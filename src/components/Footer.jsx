@@ -1,6 +1,7 @@
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Clock, Link2, Mail, MapPin, Phone } from 'lucide-react';
 import brandMark from '../assets/brand-mark.svg';
+import techPotentiaLogo from '../assets/tech-potentia-logo.jpg';
 
 export default function Footer() {
   const location = useLocation();
@@ -160,9 +161,29 @@ export default function Footer() {
 
       {/* Bottom Legal Bar */}
       <div className="border-t border-white/15 bg-[#082216]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/75">
-          <p>© 2026 Dr. Harish P. Bedekar. All rights reserved.</p>
-          <p>Maharashtra Medical Council Reg. No. 71086</p>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row items-center justify-between gap-2 text-center md:text-left text-xs text-white/75">
+          <div className="flex flex-col sm:flex-row items-center gap-1 sm:gap-3">
+            <p>© 2026 Dr. Harish P. Bedekar. All rights reserved.</p>
+            <span className="hidden sm:inline text-white/30" aria-hidden="true">•</span>
+            <p>Maharashtra Medical Council Reg. No. 71086</p>
+          </div>
+
+          <div className="flex items-center justify-center gap-1.5 text-xs tracking-wide text-[#D1C9B8]">
+            <span>Made by</span>
+            <a
+              href="https://techpotentia.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-1.5 font-medium text-[#D1C9B8] hover:text-[#E5CE9E] transition-colors"
+            >
+              <img
+                src={techPotentiaLogo}
+                alt="Tech Potentia Logo"
+                className="h-5 w-auto rounded-sm bg-white/95 px-1 py-0.5 opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all"
+              />
+              <span>Tech Potentia</span>
+            </a>
+          </div>
         </div>
       </div>
     </footer>
